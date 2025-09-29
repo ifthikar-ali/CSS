@@ -1,0 +1,26 @@
+
+.parent {
+  background-color: #00AAFF;
+  height: 200vh;
+}
+
+.child {
+  padding: 5px;
+}
+
+.child-one {
+
+    background-color: rgb(116, 255, 116);
+    top: 5px;
+}
+
+.child-two {
+    position: sticky;
+    top: 0;
+    background-color: rgb(248, 117, 117);
+}
+
+.child-three {
+    background-color: rgb(255, 116, 232);
+
+}
